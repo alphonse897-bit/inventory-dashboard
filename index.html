@@ -273,14 +273,14 @@
 <script>
 /* ============ 原始数据 ============ */
 const SAMPLE_DATA = `{
-  "date": "20261226",
-  "fetchTime": "2026-12-26 19:04:46",
+  "date": "20261227",
+  "fetchTime": "2026-12-27 19:12:58",
   "summary": {
     "totalSKU": 74,
-    "totalAvailable": 1387,
-    "outOfStock": 18,
-    "lowStock": 29,
-    "dayChange": -32
+    "totalAvailable": 1359,
+    "outOfStock": 20,
+    "lowStock": 27,
+    "dayChange": -28
   },
   "items": [
     {
@@ -344,10 +344,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "63480-yamaha-Swingarm-PR",
       "warehouse": "MY-02",
       "stockId": "69",
-      "inventoryQuantity": 10,
+      "inventoryQuantity": 9,
       "occupationQuantity": 0,
       "disabledQuantity": 0,
-      "available": 10
+      "available": 9
     },
     {
       "sku": "63480-yamaha-Swingarm",
@@ -388,10 +388,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "5755461722752161364",
       "warehouse": "MY-02",
       "stockId": "69",
-      "inventoryQuantity": 54,
+      "inventoryQuantity": 53,
       "occupationQuantity": 0,
       "disabledQuantity": 0,
-      "available": 54
+      "available": 53
     },
     {
       "sku": "63480-VESPA-FAN-RED",
@@ -465,10 +465,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "63480-CLICK-FAN-PURPLE",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 29,
+      "inventoryQuantity": 27,
       "occupationQuantity": 2,
       "disabledQuantity": 0,
-      "available": 27
+      "available": 25
     },
     {
       "sku": "63480-CLICK-FAN-SLIVER",
@@ -477,9 +477,9 @@ const SAMPLE_DATA = `{
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
       "inventoryQuantity": 54,
-      "occupationQuantity": 0,
+      "occupationQuantity": 3,
       "disabledQuantity": 0,
-      "available": 54
+      "available": 51
     },
     {
       "sku": "63480-Brake Cap-Purple",
@@ -487,8 +487,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "5821002826033143106",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 3,
-      "occupationQuantity": 3,
+      "inventoryQuantity": 2,
+      "occupationQuantity": 2,
       "disabledQuantity": 4,
       "available": -4
     },
@@ -498,10 +498,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "5821002288491142419",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 9,
-      "occupationQuantity": 3,
+      "inventoryQuantity": 6,
+      "occupationQuantity": 1,
       "disabledQuantity": 4,
-      "available": 2
+      "available": 1
     },
     {
       "sku": "63480-Brake Cap-Green",
@@ -510,9 +510,9 @@ const SAMPLE_DATA = `{
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
       "inventoryQuantity": 1,
-      "occupationQuantity": 0,
+      "occupationQuantity": 1,
       "disabledQuantity": 0,
-      "available": 1
+      "available": 0
     },
     {
       "sku": "63480-Brake Cap-Blue",
@@ -521,9 +521,9 @@ const SAMPLE_DATA = `{
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
       "inventoryQuantity": 19,
-      "occupationQuantity": 0,
+      "occupationQuantity": 1,
       "disabledQuantity": 0,
-      "available": 19
+      "available": 18
     },
     {
       "sku": "63480-Brake Cap-Gold",
@@ -553,8 +553,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "5821002288440810539",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 21,
-      "occupationQuantity": 2,
+      "inventoryQuantity": 19,
+      "occupationQuantity": 0,
       "disabledQuantity": 0,
       "available": 19
     },
@@ -575,8 +575,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "63480-honda-Swingarm-PR",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 5,
-      "occupationQuantity": 5,
+      "inventoryQuantity": 2,
+      "occupationQuantity": 2,
       "disabledQuantity": 0,
       "available": 0
     },
@@ -696,10 +696,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "5797795699982602613",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 7,
+      "inventoryQuantity": 5,
       "occupationQuantity": 2,
       "disabledQuantity": 0,
-      "available": 5
+      "available": 3
     },
     {
       "sku": "63480-Rivets-Silver",
@@ -708,9 +708,9 @@ const SAMPLE_DATA = `{
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
       "inventoryQuantity": 6,
-      "occupationQuantity": 0,
+      "occupationQuantity": 1,
       "disabledQuantity": 4,
-      "available": 2
+      "available": 1
     },
     {
       "sku": "63480-Rivets-Black",
@@ -729,8 +729,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "63480-63480-oil dipstick-sliver",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 23,
-      "occupationQuantity": 1,
+      "inventoryQuantity": 22,
+      "occupationQuantity": 0,
       "disabledQuantity": 0,
       "available": 22
     },
@@ -774,9 +774,9 @@ const SAMPLE_DATA = `{
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
       "inventoryQuantity": 8,
-      "occupationQuantity": 0,
+      "occupationQuantity": 8,
       "disabledQuantity": 3,
-      "available": 5
+      "available": -3
     },
     {
       "sku": "63480-VESPA-FAN-RED",
@@ -784,8 +784,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "5755460781529372219",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 3,
-      "occupationQuantity": 2,
+      "inventoryQuantity": 2,
+      "occupationQuantity": 1,
       "disabledQuantity": 0,
       "available": 1
     },
@@ -795,8 +795,8 @@ const SAMPLE_DATA = `{
       "goodsCode": "5755461864842599494",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 36,
-      "occupationQuantity": 1,
+      "inventoryQuantity": 35,
+      "occupationQuantity": 0,
       "disabledQuantity": 0,
       "available": 35
     },
@@ -828,10 +828,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "5755461392995981926",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 14,
-      "occupationQuantity": 2,
+      "inventoryQuantity": 12,
+      "occupationQuantity": 6,
       "disabledQuantity": 0,
-      "available": 12
+      "available": 6
     },
     {
       "sku": "63480-VESPA-FAN-BLACK",
@@ -839,10 +839,10 @@ const SAMPLE_DATA = `{
       "goodsCode": "5755461084320371561",
       "warehouse": "PH-08",
       "stockId": "5875481328595456",
-      "inventoryQuantity": 32,
+      "inventoryQuantity": 31,
       "occupationQuantity": 1,
       "disabledQuantity": 0,
-      "available": 31
+      "available": 30
     },
     {
       "sku": "63480-Brake Cap-Purple",
